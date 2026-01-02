@@ -22,3 +22,6 @@ mvn spring-boot:run
 ## Tester avec BloomRPC
 1. Importer `src/main/proto/CompteService.proto`.
 2. Utiliser l'adresse `localhost:9090`.
+
+   
+<img width="945" height="429" alt="Cap2" src="https://github.com/user-attachments/assets/c0b18e63-42a1-4a09-9899-44cc27a44d6f" />
